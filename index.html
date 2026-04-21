@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siti Nafisatul | Portfolio</title>
+    <style>
+        :root {
+            --bg-page: #d4d0c5; /* Abu-abu krem untuk luar container */
+            --bg-container: #faf8f2; /* Krem hangat untuk area dalam */
+            --header-bg: #0c0c0c; /* Hitam elegan */
+            --accent-gold: #b38b4d; /* Emas yang lebih berani */
+            --accent-green: #2c3e3a; /* Hijau pinus pekat */
+            --text-dark: #1a1a1a;
+            --text-muted: #5a5a5a;
+        }
+
+        body {
+            margin: 0;
+            padding: 50px 0;
+            font-family: 'Georgia', serif; 
+            background-color: var(--bg-page);
+            color: var(--text-dark);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--bg-container);
+            box-shadow: 0 10px 60px rgba(0,0,0,0.15);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        /* HEADER */
+        header {
+            background-color: var(--header-bg);
+            color: white;
+            display: flex;
+            padding: 70px 60px;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header-text h1 {
+            font-size: 5.5rem;
+            margin: 0;
+            line-height: 0.8;
+            letter-spacing: -3px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .header-info {
+            margin-top: 30px;
+        }
+
+        .header-info h2 {
+            font-family: 'Helvetica', sans-serif;
+            font-size: 1.1rem;
+            letter-spacing: 5px;
+            color: var(--accent-gold);
+            margin: 0;
+            text-transform: uppercase;
+        }
+
+        .profile-wrap {
+            position: relative;
+        }
+
+        .profile-img {
+            width: 280px;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 140px 140px 0 0;
+            border: 3px solid var(--accent-gold);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+        }
+
+        /* CONTENT AREA */
+        .content {
+            padding: 80px 60px;
+        }
+
+        /* QUOTE SECTION */
+        .quote-box {
+            text-align: center;
+            padding: 35px;
+            margin-bottom: 60px;
+            background: #f0ede4; /* Sedikit lebih gelap dari bg container */
+            border-top: 1px solid var(--accent-gold);
+            border-bottom: 1px solid var(--accent-gold);
+            font-style: italic;
+            font-size: 1.2rem;
+            color: var(--accent-green);
+            line-height: 1.6;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            letter-spacing: 4px;
+            color: var(--accent-green);
+            border-left: 4px solid var(--accent-gold);
+            padding-left: 15px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .description {
+            font-size: 1.1rem;
+            line-height: 1.9;
+            text-align: justify;
+            color: var(--text-dark);
+            margin-bottom: 50px;
+        }
+
+        /* GRID FOR SKILLS & PROJECTS */
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .list-item {
+            list-style: none;
+            padding: 0;
+            line-height: 2.2;
+            font-family: 'Helvetica', sans-serif;
+            font-size: 0.95rem;
+            color: #333;
+        }
+
+        .list-item li {
+            border-bottom: 1px solid #e0ddd5;
+        }
+
+        .list-item li::before {
+            content: "◆";
+            color: var(--accent-gold);
+            margin-right: 12px;
+            font-size: 0.8rem;
+        }
+
+        /* GALLERY SECTION */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 12px;
+            border: 1px solid #dcd9d0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.4s ease;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            border-color: var(--accent-gold);
+        }
+
+        .card img {
+            width: 100%;
+            aspect-ratio: 4/3;
+            object-fit: cover;
+        }
+
+        footer {
+            background: #111;
+            color: #777;
+            text-align: center;
+            padding: 40px;
+            font-family: 'Helvetica', sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="header-text">
+            <h1>PORT<br>FOLIO</h1>
+            <div class="header-info">
+                <h2>SITI NAFISATUL<br>MUNAWAROH</h2>
+                <p style="color: #888; font-family: Helvetica; font-size: 0.8rem; margin-top: 15px;">WWW.SITINAFISATUL.DEV</p>
+            </div>
+        </div>
+        <div class="profile-wrap">
+            <img src="gambar/diri.jpg.jpeg" alt="Siti Nafisatul" class="profile-img">
+        </div>
+    </header>
+
+    <div class="content">
+        <div class="quote-box">
+            "Menggabungkan empati dunia medis dengan inovasi teknologi untuk masa depan yang lebih baik."
+        </div>
+
+        <section>
+            <h2>PROFIL</h2>
+            <p class="description">
+                Saya adalah individu dengan latar belakang kesehatan yang memiliki pengalaman selama lima tahun di dunia klinis. Perjalanan tersebut membentuk ketelitian, empati, serta kemampuan analisis yang kuat dalam menghadapi berbagai situasi. Seiring berkembangnya teknologi, saya memperluas keahlian ke bidang Teknologi Informasi dengan fokus pada pengembangan solusi digital, khususnya dalam sistem kesehatan. Saya memiliki minat dalam pengembangan website, sistem informasi, serta inovasi digital yang dapat meningkatkan efisiensi pelayanan medis. Dengan kombinasi pengalaman medis dan teknologi, saya siap menciptakan solusi yang berdampak nyata bagi masyarakat.
+            </p>
+        </section>
+
+        <div class="grid-container">
+            <section>
+                <h2>SKILLS</h2>
+                <ul class="list-item">
+                    <li>HTML, CSS, JavaScript (Dasar)</li>
+                    <li>Microsoft Office (Word, Excel)</li>
+                    <li>Sistem Informasi Kesehatan</li>
+                    <li>Komunikasi & Pelayanan Pasien</li>
+                    <li>Problem Solving & Critical Thinking</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>PROJECT</h2>
+                <ul class="list-item">
+                    <li>Website Klinik Sederhana</li>
+                    <li>Aplikasi Data Pasien</li>
+                    <li>Portofolio Web Pribadi</li>
+                </ul>
+            </section>
+        </div>
+
+        <h2 style="margin-top: 40px;">GALLERY EXPERIENCE</h2>
+        <div class="gallery">
+            <div class="card"><img src="gambar/1.jpg.jpg"></div>
+            <div class="card"><img src="gambar/2.jpg.jpg"></div>
+            <div class="card"><img src="gambar/3.jpg.jpg"></div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 SITI NAFISATUL MUNAWAROH &bull; DIBUAT DENGAN SEMANGAT DIGITAL
+    </footer>
+</div>
+
+</body>
+</html>
